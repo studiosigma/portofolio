@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nur Muis Masyuun — Portofolio</title>
+<meta name="description" content="Portofolio Profesional Nur Muis Masyuun - Digital Marketing, Sales Professional, dan Digital Product Developer dengan 9+ tahun pengalaman.">
+<meta name="keywords" content="Nur Muis Masyuun, Digital Marketing, Sales, Product Development, Portofolio, Closa AI, TokoWA, MyVA">
+<meta name="author" content="Nur Muis Masyuun">
+<meta property="og:title" content="Nur Muis Masyuun — Portofolio">
+<meta property="og:description" content="9+ tahun menggabungkan Sales, Digital Marketing, dan Pengembangan Produk Digital.">
+<meta property="og:image" content="assets/profile_photo.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nur Muis Masyuun — Portofolio">
+<meta name="twitter:description" content="9+ tahun menggabungkan Sales, Digital Marketing, dan Pengembangan Produk Digital.">
+<meta name="twitter:image" content="assets/profile_photo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink: #10233B;
+    --ink-2: #16304F;
+    --paper: #F7F5EF;
+    --amber: #C9820A;
+    --amber-light: #E8A33D;
+    --teal: #0F5E5E;
+    --slate: #5B6472;
+    --line: #DCD5C4;
+    --card: #FFFFFF;
+    --text-body: #333333;
+    --nav-bg: rgba(16, 35, 59, 0.75);
+    --tag-bg: #EFEAE0;
+    --tag-text: #10233B;
+    --tool-bg: #E7F1F1;
+    --tool-text: #0F5E5E;
+    --tool-border: #CFE3E3;
+    --project-shot-bg: linear-gradient(135deg, #10233B 0%, #16304F 100%);
+    --footer-bg: #10233B;
+    --footer-text: #AEB9C7;
+    --hero-bg-start: #10233B;
+    --hero-bg-end: #16304F;
+    --hero-text: #F7F5EF;
+    --hero-tagline: #C9D2DE;
+    --hero-contact: #AEB9C7;
+  }
+
+  body.dark-theme {
+    --ink: #F7F5EF;
+    --ink-2: #AEB9C7;
+    --paper: #0F172A;
+    --amber: #E8A33D;
+    --amber-light: #F2C078;
+    --teal: #3AA6A6;
+    --slate: #94A3B8;
+    --line: #334155;
+    --card: #1E293B;
+    --text-body: #CBD5E1;
+    --nav-bg: rgba(15, 23, 42, 0.85);
+    --tag-bg: #334155;
+    --tag-text: #F7F5EF;
+    --tool-bg: #1E3A8A;
+    --tool-text: #38BDF8;
+    --tool-border: #0369A1;
+    --footer-bg: #0B0F19;
+    --footer-text: #94A3B8;
+    --hero-bg-start: #0F172A;
+    --hero-bg-end: #1E293B;
+    --hero-text: #F7F5EF;
+    --hero-tagline: #CBD5E1;
+    --hero-contact: #AEB9C7;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html{ scroll-behavior: smooth; }
+  body{
+    font-family: 'Inter', Arial, 'Liberation Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  /* ---------- SCROLL PROGRESS ---------- */
+  .scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: var(--amber-light);
+    width: 0%;
+    z-index: 1001;
+    transition: width 0.1s ease-out;
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position: sticky; top:0; z-index: 100;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display:flex; align-items:center; justify-content: space-between;
+    padding: 14px 6vw;
+    transition: background 0.3s;
+  }
+  nav .brand{ color:#fff; font-weight:800; letter-spacing:1px; font-size:15px; }
+  nav .brand span{ color: var(--amber-light); }
+  nav ul{ list-style:none; display:flex; gap: 26px; }
+  nav a{ color:#CBD3DE; text-decoration:none; font-size:13px; letter-spacing:0.5px; transition: color .2s, font-weight .2s; }
+  nav a:hover, nav a.active{ color: var(--amber-light); font-weight: 700; }
+  
+  .nav-right{ display: flex; align-items: center; }
+  
+  .nav-toggle{
+    display:none; background:none; border:none; color:#fff; font-size:22px; cursor:pointer;
+    align-items: center; justify-content: center; width: 32px; height: 32px;
+  }
+
+  .theme-toggle-btn {
+    background: rgba(255,255,255,0.08);
+    border: none;
+    color: #CBD3DE;
+    padding: 6px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+    margin-right: 12px;
+    width: 32px;
+    height: 32px;
+  }
+  .theme-toggle-btn:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+  }
+  .theme-toggle-btn .sun-icon { display: none; }
+  body.dark-theme .theme-toggle-btn .sun-icon { display: block; }
+  body.dark-theme .theme-toggle-btn .moon-icon { display: none; }
+  .theme-toggle-btn i { width: 16px; height: 16px; }
+
+  .lang-toggle{
+    display:flex; align-items:center; background: rgba(255,255,255,0.08);
+    border-radius: 20px; padding: 3px; gap: 2px;
+  }
+  .lang-btn{
+    background:none; border:none; color:#AEB9C7; font-size:11.5px; font-weight:700;
+    padding: 5px 12px; border-radius: 16px; cursor:pointer; letter-spacing:0.5px;
+    transition: background .2s, color .2s;
+  }
+  .lang-btn.active{ background: var(--amber-light); color: var(--ink); }
+  .lang-btn:hover:not(.active){ color:#fff; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position: relative;
+    background: linear-gradient(180deg, var(--hero-bg-start) 0%, var(--hero-bg-end) 100%);
+    color: var(--hero-text);
+    padding: 9vh 6vw 8vh 6vw;
+    overflow: hidden;
+  }
+  .hero-grid{
+    display:flex; justify-content: space-between; align-items:flex-end; gap: 40px; flex-wrap: wrap;
+    position: relative; z-index: 2;
+  }
+  .hero-grid > div:first-child{
+    flex: 1;
+    min-width: 280px;
+  }
+  .hero h1{
+    font-size: clamp(34px, 6vw, 58px);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 800;
+    opacity: 0;
+    animation: rise .8s ease forwards;
+  }
+  .hero .role{
+    margin-top: 8px;
+    color: var(--amber-light);
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 14px;
+    opacity:0;
+    animation: rise .8s ease .15s forwards;
+  }
+  .hero .tagline{
+    margin-top: 18px;
+    max-width: 520px;
+    color: var(--hero-tagline);
+    font-size: 15px;
+    opacity:0;
+    animation: rise .8s ease .3s forwards;
+  }
+  .hero .contact-row{
+    margin-top: 22px;
+    display:flex; gap:14px; flex-wrap:wrap;
+    font-family: monospace;
+    font-size: 12.5px;
+    color: var(--hero-contact);
+    opacity:0;
+    animation: rise .8s ease .45s forwards;
+    align-items: center;
+  }
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: background .2s, border-color .2s;
+  }
+  .contact-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(232, 163, 61, 0.4);
+  }
+  .contact-item i {
+    width: 14px;
+    height: 14px;
+    color: var(--amber-light);
+  }
+  .hero .contact-row a{ color: var(--hero-contact); text-decoration:none; border-bottom: 1px solid transparent; }
+  .hero .contact-row a:hover{ border-color: var(--amber-light); color:#fff; }
+  .copy-btn {
+    background: none;
+    border: none;
+    color: var(--hero-contact);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    transition: color .2s;
+  }
+  .copy-btn:hover {
+    color: var(--amber-light);
+  }
+  .copy-btn i {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Toast Notification */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--ink);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    z-index: 1000;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s;
+    opacity: 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+  .toast i {
+    color: var(--amber-light);
+    width: 16px;
+    height: 16px;
+  }
+
+  @keyframes rise{ from{ opacity:0; transform: translateY(16px);} to{opacity:1; transform:none;} }
+
+  .growth-svg{ position:absolute; right:0; bottom:0; width: 46vw; max-width:640px; opacity:.9; z-index:1; }
+
+  .profile-photo-wrap{ position:relative; z-index:3; }
+  .profile-photo{
+    width:180px; height:225px; border-radius:20px;
+    border: 3px solid var(--amber-light);
+    background: var(--ink-2);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    cursor:default; overflow:hidden; position:relative;
+    box-shadow: 0 16px 36px rgba(0,0,0,0.45);
+    transition: transform .3s;
+    opacity:0;
+    animation: rise .8s ease .2s forwards;
+  }
+  .profile-photo:hover{ transform: scale(1.04); }
+  .profile-photo input{ display:none; }
+  .profile-photo .ppIcon{ font-size:44px; }
+  .profile-photo .ppText{ font-size:10.5px; color:#CBD3DE; text-align:center; margin-top:6px; padding:0 14px; line-height:1.4; }
+  .profile-photo img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .profile-photo.has-image .ppIcon, .profile-photo.has-image .ppText{ display:none; }
+  .pp-remove{
+    position:absolute; top:8px; right:8px; display:none; z-index:5;
+    background: rgba(16,35,59,0.75); color:#fff; border:none; border-radius:50%;
+    width:24px; height:24px; font-size:13px; cursor:pointer;
+  }
+  .profile-photo.has-image .pp-remove{ display:block; }
+
+  @media (max-width: 760px){
+    .hero-grid{ flex-direction: column; align-items:center; text-align:center; }
+    .hero .contact-row{ justify-content:center; }
+    .profile-photo{ width:140px; height:175px; }
+  }
+
+  /* ---------- STAT STRIP ---------- */
+  .stats{
+    display:flex; flex-wrap:wrap;
+    background: var(--card);
+    border-bottom: 1px solid var(--line);
+  }
+  .stat{
+    flex:1; min-width: 150px;
+    padding: 28px 30px;
+    border-right: 1px solid var(--line);
+  }
+  .stat:last-child{ border-right:none; }
+  .stat .num{
+    font-family: monospace; font-weight:800; font-size: 30px; color: var(--teal);
+  }
+  .stat .label{ margin-top:4px; font-size:11.5px; letter-spacing:.5px; text-transform:uppercase; color:var(--slate); }
+
+  /* ---------- SECTIONS ---------- */
+  section{ padding: 8vh 6vw; max-width: 1180px; margin: 0 auto; }
+  .section-title{
+    font-size: 12px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase;
+    border-bottom: 3px solid var(--amber); display:inline-block; padding-bottom:6px; margin-bottom: 30px;
+  }
+  .reveal{ opacity:0; transform: translateY(24px); transition: all .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.visible{ opacity:1; transform:none; }
+
+  .profile-text{ max-width: 780px; font-size:15px; color: var(--text-body); }
+
+  /* ---------- EXPERIENCE ---------- */
+  .timeline{ position:relative; padding-left: 26px; }
+  .timeline::before{ content:""; position:absolute; left:13px; top:6px; bottom:6px; width:2px; background:var(--line); }
+  .job{ position:relative; padding-left: 22px; margin-bottom: 28px; transition: transform .25s ease; }
+  .job:hover{ transform: translateX(4px); }
+  .job::before{
+    content:""; position:absolute; left:-21px; top:5px; width:12px; height:12px; border-radius:50%;
+    background: var(--teal); border:3px solid var(--paper); box-shadow: 0 0 0 1px var(--teal);
+    transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease;
+  }
+  .job:hover::before{
+    transform: scale(1.25);
+    background: var(--amber-light);
+    box-shadow: 0 0 0 2px var(--amber);
+  }
+  .job .years{ font-family:monospace; color:var(--amber); font-weight:700; font-size:12.5px; }
+  .job .title{ font-size:19px; font-weight:800; margin-top:2px; }
+  .job .company{ font-style:italic; color:var(--slate); margin-bottom:10px; }
+  .job ul{ padding-left: 20px; }
+  .job li{ margin-bottom:6px; color: var(--text-body); font-size:14px; }
+
+  .case-study{
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--teal);
+    border-radius: 4px;
+    padding: 22px 24px;
+    transition: box-shadow .25s, transform .25s;
+  }
+  .case-study:hover{ box-shadow: 0 10px 26px rgba(16,35,59,0.08); transform: translateY(-3px); }
+  .case-study .ctitle{ font-weight:800; font-size:15px; margin-bottom:8px; }
+  .case-study p{ font-size:13.8px; color: var(--text-body); margin-bottom: 16px; }
+
+  /* ---------- PROJECTS ---------- */
+  .project-grid{
+    display:grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .project-card{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow:hidden;
+    display:flex; flex-direction:column;
+    transition: box-shadow .25s, transform .25s;
+  }
+  .project-card:hover{ box-shadow: 0 14px 30px rgba(16,35,59,0.1); transform: translateY(-4px); }
+  .project-card:hover .project-shot img{ transform: scale(1.06); }
+  .project-shot{
+    height: 130px;
+    background: var(--project-shot-bg);
+    position: relative;
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden;
+  }
+  .project-shot .shot-lines{ position:absolute; inset:0; width:100%; height:100%; opacity:.35; }
+  .project-shot .badge{
+    width:52px; height:52px; border-radius:50%;
+    background: rgba(255,255,255,0.08);
+    border: 1.5px solid rgba(232,163,61,0.55);
+    display:flex; align-items:center; justify-content:center;
+    font-size: 26px;
+    position: relative; z-index:1;
+  }
+  .project-shot input{ display:none; }
+  .project-shot label{
+    position:absolute; inset:0; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    color:#CBD3DE; font-size:11px; text-align:center; padding: 10px;
+    background: rgba(16, 35, 59, 0.0);
+    opacity:0; transition: opacity .2s;
+    z-index:2;
+  }
+  .project-shot:hover label{ opacity:1; background: rgba(16, 35, 59, 0.6); }
+  .project-shot img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; transition: transform .4s ease; }
+  .project-shot.has-image .badge, .project-shot.has-image .shot-lines{ display:none; }
+  .project-body{ padding: 18px 20px 20px; display:flex; flex-direction:column; flex:1; }
+  .project-body .pname{ font-weight:800; font-size:16px; margin-bottom:7px; }
+  .project-body .pdesc{ font-size:13px; line-height:1.55; color: var(--text-body); margin-bottom:14px; flex:1; }
+  .project-body .ptags{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .project-body .ptags span{
+    font-size:10.5px; background: var(--tag-bg); border:1px solid var(--line); color: var(--slate);
+    padding:3px 8px; border-radius:12px;
+  }
+  .project-link{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:12.5px; font-weight:700; color: var(--teal); text-decoration:none;
+    border-bottom: 1.5px solid var(--teal); align-self:flex-start; padding-bottom:2px;
+    transition: color .2s, border-color .2s;
+  }
+  .project-link:hover{ color: var(--amber); border-color: var(--amber); }
+
+  /* Project filtering and animation */
+  .filter-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+  .filter-btn {
+    background: rgba(16, 35, 59, 0.05);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.15s;
+  }
+  body.dark-theme .filter-btn {
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .filter-btn:hover {
+    background: rgba(16, 35, 59, 0.1);
+    transform: translateY(-1px);
+  }
+  body.dark-theme .filter-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  .filter-btn.active {
+    background: var(--teal);
+    color: #fff;
+    border-color: var(--teal);
+  }
+  .project-card.hide {
+    display: none;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .project-card:not(.hide) {
+    animation: fadeIn 0.4s ease forwards;
+  }
+
+  @media (max-width: 900px){
+    .project-grid{ grid-template-columns: 1fr; }
+  }
+
+  /* ---------- SKILLS / TOOLS / SIDE GRID ---------- */
+  .grid-two{ display:grid; grid-template-columns: 1.5fr 1fr; gap: 50px; }
+  .tag-group{ display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    background: var(--tag-bg); border:1px solid var(--line); color: var(--tag-text);
+    font-size:12.5px; padding:6px 12px; border-radius:20px;
+    transition: transform .15s, background .15s;
+  }
+  .tag:hover{ transform: translateY(-2px); background: var(--line); }
+  .tag.tool{ background: var(--tool-bg); border-color: var(--tool-border); color: var(--tool-text); }
+
+  .cert-list{ margin-top: 10px; }
+  .cert{ padding: 12px 0; border-bottom:1px solid var(--line); }
+  .cert:last-child{ border-bottom:none; }
+  .cert .cname{ font-weight:700; font-size:14px; }
+  .cert .cissuer{ font-size:12.5px; color:var(--slate); }
+
+  .edu{ margin-bottom: 16px; }
+  .edu .degree{ font-weight:700; font-size:14px; }
+  .edu .school{ font-size:12.5px; color:var(--slate); }
+  .edu .eyears{ font-family:monospace; font-size:11.5px; color:var(--amber); }
+
+  footer{
+    background: var(--footer-bg); color: var(--footer-text); text-align:center; padding: 28px 6vw; font-size:12.5px;
+    transition: background 0.3s, color 0.3s;
+  }
+  footer a{ color: var(--amber-light); text-decoration:none; }
+
+  @media (max-width: 760px){
+    .nav-toggle{ display:flex; }
+    nav ul{
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: rgba(16, 35, 59, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 20px 6vw;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 16px;
+    }
+    body.dark-theme nav ul {
+      background: rgba(15, 23, 42, 0.95);
+    }
+    nav ul.open {
+      display: flex;
+    }
+    .grid-two{ grid-template-columns: 1fr; }
+    .stats{ flex-direction: column; }
+    .stat{ border-right:none; border-bottom:1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="toast" id="toast">
+  <i data-lucide="check-circle" style="width:16px; height:16px; margin-right:8px; vertical-align:middle; display:inline-block;"></i>
+  <span id="toastMsg"></span>
+</div>
+
+<nav>
+  <div class="brand">NUR MUIS <span>MASYUUN</span></div>
+  <ul id="navMenu">
+    <li><a href="#profil" id="nav-profil">Profil</a></li>
+    <li><a href="#pengalaman" id="nav-pengalaman">Pengalaman</a></li>
+    <li><a href="#proyek" id="nav-proyek">Proyek</a></li>
+    <li><a href="#keahlian" id="nav-keahlian">Keahlian</a></li>
+    <li><a href="#sertifikasi" id="nav-sertifikasi">Sertifikasi</a></li>
+  </ul>
+  <div class="nav-right">
+    <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+      <i data-lucide="sun" class="sun-icon"></i>
+      <i data-lucide="moon" class="moon-icon"></i>
+    </button>
+    <div class="lang-toggle">
+      <button type="button" class="lang-btn active" data-lang="id">ID</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <i data-lucide="menu" id="menuIcon"></i>
+    </button>
+  </div>
+</nav>
+
+<div class="hero">
+  <svg class="growth-svg" viewBox="0 0 300 200" preserveAspectRatio="none">
+    <polyline points="0,180 60,150 100,160 140,110 180,120 220,60 260,70 300,20"
+              fill="none" stroke="#C9820A" stroke-width="4" opacity="0.55"/>
+    <polyline points="0,195 60,175 100,178 140,150 180,155 220,110 260,115 300,75"
+              fill="none" stroke="#3D5170" stroke-width="3" opacity="0.6"/>
+  </svg>
+  <div class="hero-grid">
+    <div>
+      <h1>Nur Muis Masyuun</h1>
+      <div class="role">Digital Marketing &amp; Sales Professional</div>
+      <p class="tagline" id="hero-tagline">9+ tahun menggabungkan Sales, Digital Marketing, dan Pengembangan Produk Digital — membangun strategi pemasaran berbasis data untuk pertumbuhan bisnis.</p>
+      <div class="contact-row">
+        <div class="contact-item">
+          <i data-lucide="phone"></i>
+          <a href="tel:+6281388887131">0813-8888-7131</a>
+          <button class="copy-btn" onclick="copyText('+6281388887131', 'Phone number copied!', 'Nomor telepon disalin!')" aria-label="Copy phone number">
+            <i data-lucide="copy"></i>
+          </button>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="mail"></i>
+          <a href="mailto:muismasy@gmail.com">muismasy@gmail.com</a>
+          <button class="copy-btn" onclick="copyText('muismasy@gmail.com', 'Email copied!', 'Email disalin!')" aria-label="Copy email">
+            <i data-lucide="copy"></i>
+          </button>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="linkedin"></i>
+          <a href="https://linkedin.com/in/nurmuis" target="_blank">linkedin.com/in/nurmuis</a>
+        </div>
+      </div>
+    </div>
+    <div class="profile-photo-wrap">
+      <div class="profile-photo has-image" id="profilePhoto">
+        <img src="assets/profile_photo.png" alt="Nur Muis Masyuun">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="num" data-target="9" data-suffix="+">0</div><div class="label" id="stat-label-1">Tahun Pengalaman</div></div>
+  <div class="stat"><div class="num" data-target="14" data-suffix="%">0</div><div class="label" id="stat-label-2">Rata-rata Growth YoY</div></div>
+  <div class="stat"><div class="num">BNSP</div><div class="label" id="stat-label-3">Certified Digital Marketing</div></div>
+  <div class="stat"><div class="num" data-target="3">0</div><div class="label" id="stat-label-4">Sertifikasi Profesional</div></div>
+</div>
+
+<section id="profil">
+  <div class="section-title reveal" id="section-title-profil">Profil</div>
+  <p class="profile-text reveal" id="profile-text">
+    Profesional dengan pengalaman lebih dari 9 tahun yang menggabungkan Sales, Digital Marketing, dan
+    Pengembangan Produk Digital. Memiliki ketertarikan dalam membangun solusi digital melalui website dan
+    AI-assisted development, serta menerapkan strategi pemasaran berbasis data untuk membantu bisnis
+    meningkatkan visibilitas, pertumbuhan, dan pengalaman pelanggan. Aktif mengembangkan proyek digital
+    secara mandiri sebagai sarana mengasah kemampuan di bidang product development, website development,
+    SEO, dan AI.
+  </p>
+</section>
+
+<section id="pengalaman">
+  <div class="section-title reveal" id="section-title-pengalaman">Pengalaman &amp; Campaign</div>
+  <div class="timeline">
+
+    <div class="job reveal">
+      <div class="years">2025 — Sekarang</div>
+      <div class="title" id="job1-title">Marketing &amp; Event</div>
+      <div class="company">PT Amanah Kreasi Digital (DAVDIGI)</div>
+      <ul id="job1-bullets">
+        <li>Merancang dan mengelola strategi digital marketing untuk berbagai klien melalui Meta Ads dan Google Ads sesuai target bisnis.</li>
+        <li>Menyusun proposal serta melakukan presentasi (pitching) layanan digital advertising kepada calon klien.</li>
+        <li>Berkoordinasi dengan tim internal dalam pelaksanaan campaign digital untuk memastikan target dan timeline tercapai.</li>
+        <li>Mengelola penyelenggaraan event perusahaan secara end-to-end, dari perencanaan hingga evaluasi.</li>
+      </ul>
+    </div>
+
+    <div class="job reveal">
+      <div class="years">2019 — 2025</div>
+      <div class="title" id="job2-title">Key Account Salesman</div>
+      <div class="company">PT Tambun Distribusindo Raya (Wings Group)</div>
+      <ul id="job2-bullets">
+        <li>Meningkatkan omzet penjualan wilayah Tambun Selatan dengan pertumbuhan rata-rata minimal 14% Year-on-Year (YoY).</li>
+        <li>Bertanggung jawab atas pencapaian target penjualan, distribusi produk, dan pengembangan area pemasaran.</li>
+        <li>Menjalankan strategi penjualan dan program promosi untuk meningkatkan distribusi dan ketersediaan produk.</li>
+        <li>Membangun hubungan jangka panjang dengan pelanggan guna meningkatkan loyalitas dan pertumbuhan bisnis.</li>
+      </ul>
+    </div>
+
+    <div class="job reveal">
+      <div class="years">2017 — 2019</div>
+      <div class="title" id="job3-title">Salesman General Trade</div>
+      <div class="company">PT Tambun Distribusindo Raya (Wings Group)</div>
+      <ul id="job3-bullets">
+        <li>Mengelola area penjualan General Trade dan memastikan pencapaian target penjualan.</li>
+        <li>Meningkatkan distribusi serta ketersediaan produk di outlet yang menjadi tanggung jawab.</li>
+        <li>Menjalankan aktivitas merchandising dan implementasi program promosi perusahaan.</li>
+      </ul>
+    </div>
+
+    <div class="job reveal">
+      <div class="years">2016 — 2017</div>
+      <div class="title" id="job4-title">Salesman Retail</div>
+      <div class="company">PT Tambun Distribusindo Raya (Wings Group)</div>
+      <ul id="job4-bullets">
+        <li>Mengembangkan cakupan outlet dan meningkatkan distribusi produk di wilayah kerja.</li>
+        <li>Menjaga standar display dan merchandising produk di outlet.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="proyek">
+  <div class="section-title reveal" id="section-title-proyek">Proyek &amp; Produk Digital</div>
+  <p class="reveal" id="proyek-intro" style="max-width:780px; color: var(--text-body); font-size:14.5px; margin-bottom:24px;">
+    Selain di bidang marketing, saya juga aktif membangun produk digital sendiri — mulai dari riset masalah,
+    desain alur produk, hingga peluncuran ke pengguna nyata.
+  </p>
+  
+  <div class="filter-container reveal" id="filterContainer">
+    <button class="filter-btn active" data-filter="all" id="filter-all">Semua</button>
+    <button class="filter-btn" data-filter="saas" id="filter-saas">SaaS</button>
+    <button class="filter-btn" data-filter="ai" id="filter-ai">AI &amp; Otomatisasi</button>
+    <button class="filter-btn" data-filter="ecommerce" id="filter-ecommerce">E-commerce</button>
+  </div>
+
+  <div class="project-grid reveal">
+
+    <div class="project-card" data-category="saas ecommerce">
+      <div class="project-shot has-image" id="proj1">
+        <img src="assets/tokowa_screenshot.png" alt="TokoWA Screenshot">
+      </div>
+      <div class="project-body">
+        <div class="pname">TokoWA</div>
+        <p class="pdesc" id="proj1-desc">Platform SaaS toko online yang memungkinkan UMKM membuat etalase produk dan menerima checkout langsung ke WhatsApp tanpa potongan komisi. Dilengkapi dashboard manajemen produk dan impor produk massal dari Excel.</p>
+        <div class="ptags"><span>SaaS</span><span>E-commerce</span><span>Dashboard</span></div>
+        <a class="project-link" href="https://promosidigital.com" target="_blank" id="proj1-link">Lihat proyek <i data-lucide="external-link" style="width:12px; height:12px; display:inline-block; vertical-align:middle; margin-left:2px;"></i></a>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="saas ai">
+      <div class="project-shot has-image" id="proj2">
+        <img src="assets/closa_ai_screenshot.png" alt="Closa AI Screenshot">
+      </div>
+      <div class="project-body">
+        <div class="pname">Closa AI</div>
+        <p class="pdesc" id="proj2-desc">Platform AI agent omnichannel untuk otomatisasi sales dan customer service di WhatsApp, Telegram, Instagram, dan Facebook — lengkap dengan auto-reply berbasis AI, sales pipeline kanban, dan broadcast campaign.</p>
+        <div class="ptags"><span>AI Agent</span><span>Automation</span><span>CRM</span></div>
+        <a class="project-link" href="https://closa.id" target="_blank" id="proj2-link">Lihat proyek <i data-lucide="external-link" style="width:12px; height:12px; display:inline-block; vertical-align:middle; margin-left:2px;"></i></a>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="ai">
+      <div class="project-shot has-image" id="proj3">
+        <img src="assets/myva_screenshot.png" alt="MyVA Screenshot">
+      </div>
+      <div class="project-body">
+        <div class="pname">MyVA</div>
+        <p class="pdesc" id="proj3-desc">Asisten pribadi berbasis AI yang berjalan langsung di WhatsApp sebagai "second brain" — mencatat tugas, pengingat, dan keuangan pengguna, terintegrasi dengan Google Calendar, Drive, dan Gmail.</p>
+        <div class="ptags"><span>AI Assistant</span><span>WhatsApp API</span><span>Google Integration</span></div>
+        <a class="project-link" href="https://suitable-marlena-studio6ma-29edebbb.koyeb.app" target="_blank" id="proj3-link">Lihat proyek <i data-lucide="external-link" style="width:12px; height:12px; display:inline-block; vertical-align:middle; margin-left:2px;"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="keahlian">
+  <div class="grid-two">
+    <div class="reveal">
+      <div class="section-title" id="section-title-keahlian">Keahlian</div>
+      <div class="tag-group">
+        <span class="tag">Digital Marketing</span>
+        <span class="tag">Meta Ads</span>
+        <span class="tag">Google Ads</span>
+        <span class="tag">Sales &amp; Negotiation</span>
+        <span class="tag">Client Relationship Mgmt</span>
+        <span class="tag">Market Analysis</span>
+        <span class="tag">Event Coordination</span>
+        <span class="tag">Microsoft Excel</span>
+      </div>
+      <div class="section-title" id="section-title-tools" style="margin-top:36px;">Tools</div>
+      <div class="tag-group">
+        <span class="tag tool">Meta Business Suite</span>
+        <span class="tag tool">Google Ads</span>
+        <span class="tag tool">Google Analytics</span>
+        <span class="tag tool">WordPress</span>
+        <span class="tag tool">Canva</span>
+        <span class="tag tool">CapCut</span>
+        <span class="tag tool">ChatGPT / Claude</span>
+      </div>
+    </div>
+
+    <div class="reveal" id="sertifikasi">
+      <div class="section-title" id="section-title-sertifikasi">Sertifikasi</div>
+      <div class="cert-list">
+        <div class="cert"><div class="cname">Certified Digital Marketing Specialist</div><div class="cissuer">BNSP RI · 2025</div></div>
+        <div class="cert"><div class="cname">Microsoft Excel for Career</div><div class="cissuer">KarirNex · 2023</div></div>
+        <div class="cert"><div class="cname">AI for Work</div><div class="cissuer">Hactiv8 · 2026</div></div>
+      </div>
+      <div class="section-title" id="section-title-pendidikan" style="margin-top:36px;">Pendidikan</div>
+      <div class="edu">
+        <div class="degree" id="edu1-degree">Manajemen Pemasaran</div>
+        <div class="school">STIE Mulia Pratama</div>
+        <div class="eyears">2020 — 2024</div>
+      </div>
+      <div class="edu">
+        <div class="degree" id="edu2-degree">Teknik Audio Video</div>
+        <div class="school">SMK Adi Sumarmo Colomadu</div>
+        <div class="eyears">2013 — 2016</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Nur Muis Masyuun · <a href="mailto:muismasy@gmail.com"><i data-lucide="mail" style="display:inline-block; width:14px; height:14px; vertical-align:middle; margin-right:4px;"></i>muismasy@gmail.com</a> · <a href="https://linkedin.com/in/nurmuis" target="_blank"><i data-lucide="linkedin" style="display:inline-block; width:14px; height:14px; vertical-align:middle; margin-right:4px;"></i>LinkedIn</a>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Animated counters
+  const counters = document.querySelectorAll('.stat .num[data-target]');
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const el = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        const suffix = el.dataset.suffix || '';
+        let cur = 0;
+        const step = Math.max(1, Math.round(target / 30));
+        const timer = setInterval(() => {
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(timer); }
+          el.textContent = cur + suffix;
+        }, 30);
+        counterIO.unobserve(el);
+      }
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(c => counterIO.observe(c));
+
+  // ---------- Language toggle (ID / EN) ----------
+  const translations = {
+    "nav-profil": { id: "Profil", en: "Profile" },
+    "nav-pengalaman": { id: "Pengalaman", en: "Experience" },
+    "nav-proyek": { id: "Proyek", en: "Projects" },
+    "nav-keahlian": { id: "Keahlian", en: "Skills" },
+    "nav-sertifikasi": { id: "Sertifikasi", en: "Certifications" },
+
+    "hero-tagline": {
+      id: "9+ tahun menggabungkan Sales, Digital Marketing, dan Pengembangan Produk Digital — membangun strategi pemasaran berbasis data untuk pertumbuhan bisnis.",
+      en: "9+ years combining Sales, Digital Marketing, and Digital Product Development — building data-driven marketing strategies for business growth."
+    },
+
+    "stat-label-1": { id: "Tahun Pengalaman", en: "Years of Experience" },
+    "stat-label-2": { id: "Rata-rata Growth YoY", en: "Avg. YoY Growth" },
+    "stat-label-4": { id: "Sertifikasi Profesional", en: "Professional Certifications" },
+
+    "section-title-profil": { id: "Profil", en: "Profile" },
+    "profile-text": {
+      id: "Profesional dengan pengalaman lebih dari 9 tahun yang menggabungkan Sales, Digital Marketing, dan Pengembangan Produk Digital. Memiliki ketertarikan dalam membangun solusi digital melalui website dan AI-assisted development, serta menerapkan strategi pemasaran berbasis data untuk membantu bisnis meningkatkan visibilitas, pertumbuhan, dan pengalaman pelanggan. Aktif mengembangkan proyek digital secara mandiri sebagai sarana mengasah kemampuan di bidang product development, website development, SEO, dan AI.",
+      en: "A professional with over 9 years of experience combining Sales, Digital Marketing, and Digital Product Development. Passionate about building digital solutions through websites and AI-assisted development, and applying data-driven marketing strategies to help businesses grow their visibility, growth, and customer experience. Actively builds digital projects independently to sharpen skills in product development, website development, SEO, and AI."
+    },
+
+    "section-title-pengalaman": { id: "Pengalaman &amp; Campaign", en: "Experience &amp; Campaigns" },
+
+    "job1-title": { id: "Marketing &amp; Event", en: "Marketing &amp; Event" },
+    "job1-bullets": {
+      id: `<li>Merancang dan mengelola strategi digital marketing untuk berbagai klien melalui Meta Ads dan Google Ads sesuai target bisnis.</li>
+        <li>Menyusun proposal serta melakukan presentasi (pitching) layanan digital advertising kepada calon klien.</li>
+        <li>Berkoordinasi dengan tim internal dalam pelaksanaan campaign digital untuk memastikan target dan timeline tercapai.</li>
+        <li>Mengelola penyelenggaraan event perusahaan secara end-to-end, dari perencanaan hingga evaluasi.</li>`,
+      en: `<li>Designed and managed digital marketing strategies for various clients through Meta Ads and Google Ads to meet business targets.</li>
+        <li>Prepared proposals and delivered pitches for digital advertising services to prospective clients.</li>
+        <li>Coordinated with internal teams on digital campaign execution to keep targets and timelines on track.</li>
+        <li>Managed company events end-to-end, from planning through evaluation.</li>`
+    },
+
+    "job2-title": { id: "Key Account Salesman", en: "Key Account Salesman" },
+    "job2-bullets": {
+      id: `<li>Meningkatkan omzet penjualan wilayah Tambun Selatan dengan pertumbuhan rata-rata minimal 14% Year-on-Year (YoY).</li>
+        <li>Bertanggung jawab atas pencapaian target penjualan, distribusi produk, dan pengembangan area pemasaran.</li>
+        <li>Menjalankan strategi penjualan dan program promosi untuk meningkatkan distribusi dan ketersediaan produk.</li>
+        <li>Membangun hubungan jangka panjang dengan pelanggan guna meningkatkan loyalitas dan pertumbuhan bisnis.</li>`,
+      en: `<li>Grew sales revenue in the South Tambun area with an average growth of at least 14% Year-on-Year (YoY).</li>
+        <li>Responsible for achieving sales targets, product distribution, and market area development.</li>
+        <li>Executed sales strategies and promotional programs to improve product distribution and availability.</li>
+        <li>Built long-term customer relationships to increase loyalty and business growth.</li>`
+    },
+
+    "job3-title": { id: "Salesman General Trade", en: "General Trade Salesman" },
+    "job3-bullets": {
+      id: `<li>Mengelola area penjualan General Trade dan memastikan pencapaian target penjualan.</li>
+        <li>Meningkatkan distribusi serta ketersediaan produk di outlet yang menjadi tanggung jawab.</li>
+        <li>Menjalankan aktivitas merchandising dan implementasi program promosi perusahaan.</li>`,
+      en: `<li>Managed the General Trade sales area and ensured sales targets were met.</li>
+        <li>Improved product distribution and availability at assigned outlets.</li>
+        <li>Carried out merchandising activities and implemented company promotional programs.</li>`
+    },
+
+    "job4-title": { id: "Salesman Retail", en: "Retail Salesman" },
+    "job4-bullets": {
+      id: `<li>Mengembangkan cakupan outlet dan meningkatkan distribusi produk di wilayah kerja.</li>
+        <li>Menjaga standar display dan merchandising produk di outlet.</li>`,
+      en: `<li>Expanded outlet coverage and improved product distribution across the assigned area.</li>
+        <li>Maintained product display and merchandising standards at outlets.</li>`
+    },
+
+    "section-title-proyek": { id: "Proyek &amp; Produk Digital", en: "Projects &amp; Digital Products" },
+    "proyek-intro": {
+      id: "Selain di bidang marketing, saya juga aktif membangun produk digital sendiri — mulai dari riset masalah, desain alur produk, hingga peluncuran ke pengguna nyata.",
+      en: "Beyond marketing, I also actively build my own digital products — from problem research and product flow design to launching them to real users."
+    },
+
+    "proj1-desc": {
+      id: "Platform SaaS toko online yang memungkinkan UMKM membuat etalase produk dan menerima checkout langsung ke WhatsApp tanpa potongan komisi. Dilengkapi dashboard manajemen produk dan impor produk massal dari Excel.",
+      en: "A SaaS online store platform that lets small businesses create a product storefront and receive checkout requests directly on WhatsApp with no commission cut. Includes a product management dashboard and bulk product import from Excel."
+    },
+    "proj2-desc": {
+      id: "Platform AI agent omnichannel untuk otomatisasi sales dan customer service di WhatsApp, Telegram, Instagram, dan Facebook — lengkap dengan auto-reply berbasis AI, sales pipeline kanban, dan broadcast campaign.",
+      en: "An omnichannel AI agent platform for automating sales and customer service across WhatsApp, Telegram, Instagram, and Facebook — featuring AI-powered auto-replies, a sales pipeline kanban board, and broadcast campaigns."
+    },
+    "proj3-desc": {
+      id: "Asisten pribadi berbasis AI yang berjalan langsung di WhatsApp sebagai \"second brain\" — mencatat tugas, pengingat, dan keuangan pengguna, terintegrasi dengan Google Calendar, Drive, dan Gmail.",
+      en: "A personal AI assistant that runs directly on WhatsApp as a \"second brain\" — tracking tasks, reminders, and finances, integrated with Google Calendar, Drive, and Gmail."
+    },
+    "proj1-link": { id: "Lihat proyek ↗", en: "View project ↗" },
+    "proj2-link": { id: "Lihat proyek ↗", en: "View project ↗" },
+    "proj3-link": { id: "Lihat proyek ↗", en: "View project ↗" },
+
+    "section-title-keahlian": { id: "Keahlian", en: "Skills" },
+    "section-title-tools": { id: "Tools", en: "Tools" },
+    "section-title-sertifikasi": { id: "Sertifikasi", en: "Certifications" },
+    "section-title-pendidikan": { id: "Pendidikan", en: "Education" },
+
+    "edu1-degree": { id: "Manajemen Pemasaran", en: "Marketing Management" },
+    "edu2-degree": { id: "Teknik Audio Video", en: "Audio Video Engineering" },
+  };
+
+  function setLang(lang) {
+    Object.keys(translations).forEach(key => {
+      const el = document.getElementById(key);
+      if (!el) return;
+      const text = translations[key][lang];
+      if (el.tagName === 'UL') {
+        el.innerHTML = text;
+      } else {
+        el.innerHTML = text;
+      }
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    document.documentElement.lang = lang === 'en' ? 'en' : 'id';
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.addEventListener('click', () => setLang(btn.dataset.lang));
+  });
+
+  // ---------- Active Navigation Highlight ----------
+  const sections = document.querySelectorAll('section, #sertifikasi');
+  const navLinks = document.querySelectorAll('nav a');
+
+  window.addEventListener('scroll', () => {
+    let current = "";
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.clientHeight;
+      if (window.scrollY >= (sectionTop - 180)) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) {
+        link.classList.add('active');
+      }
+    });
+  });
+
+  // ---------- Scroll progress indicator ----------
+  const progressEl = document.getElementById('scrollProgress');
+  window.addEventListener('scroll', () => {
+    const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+    if (totalHeight > 0) {
+      const progress = (window.scrollY / totalHeight) * 100;
+      progressEl.style.width = progress + '%';
+    }
+  });
+
+  // ---------- Mobile Navigation Drawer Toggle ----------
+  const navToggle = document.getElementById('navToggle');
+  const navMenu = document.getElementById('navMenu');
+  const menuIcon = document.getElementById('menuIcon');
+
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      if (menuIcon) {
+        if (isOpen) {
+          menuIcon.setAttribute('data-lucide', 'x');
+        } else {
+          menuIcon.setAttribute('data-lucide', 'menu');
+        }
+        lucide.createIcons();
+      }
+    });
+
+    // Close menu when clicking links
+    document.querySelectorAll('#navMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('open');
+        if (menuIcon) {
+          menuIcon.setAttribute('data-lucide', 'menu');
+          lucide.createIcons();
+        }
+      });
+    });
+  }
+
+  // ---------- Dark/Light Theme Switcher ----------
+  const themeToggle = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+  if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+    document.body.classList.add('dark-theme');
+  } else {
+    document.body.classList.remove('dark-theme');
+  }
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.body.classList.toggle('dark-theme');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  }
+
+  // ---------- Copy text to clipboard with Toast ----------
+  const toast = document.getElementById('toast');
+  const toastMsg = document.getElementById('toastMsg');
+
+  window.copyText = function(text, enMsg, idMsg) {
+    navigator.clipboard.writeText(text).then(() => {
+      if (toast && toastMsg) {
+        const currentLang = document.documentElement.lang || 'id';
+        toastMsg.textContent = currentLang === 'en' ? enMsg : idMsg;
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3000);
+      }
+    }).catch(err => {
+      console.error('Could not copy text: ', err);
+    });
+  };
+
+  // ---------- Project tags filter ----------
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      projectCards.forEach(card => {
+        const categories = card.getAttribute('data-category').split(' ');
+        if (filterValue === 'all' || categories.includes(filterValue)) {
+          card.classList.remove('hide');
+        } else {
+          card.classList.add('hide');
+        }
+      });
+    });
+  });
+
+  // ---------- Initialize Lucide Icons ----------
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
